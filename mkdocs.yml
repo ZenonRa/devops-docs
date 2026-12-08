@@ -1,0 +1,14 @@
+site_name: DevOps Operations Handbook
+site_description: Учебная документация по DevOps
+site_author: "Впиши своё ФИО"
+repo_name: ZenonRa/devops-docs
+repo_url: https://github.com/ZenonRa/devops-docs
+
+theme:
+  name: mkdocs
+  locale: ru
+
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
